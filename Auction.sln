@@ -1,0 +1,67 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{FED7EAAF-A26A-45F7-BE29-6CF86E21FBC3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{7A632FBF-D089-4D98-8B55-87EEDEC687AD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{E7BE034F-4F4B-4BED-AA68-90B3C300A3CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Auction.Application", "src\Core\Auction.Application\Auction.Application.csproj", "{23672DF2-6376-4A7D-90F1-656E700DBE3C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Auction.Domain", "src\Core\Auction.Domain\Auction.Domain.csproj", "{E42C1121-8AF5-4C7A-B1E2-A26DA3ACE46D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Auction.Infrastructure", "src\infrastructure\Auction.Infrastructure\Auction.Infrastructure.csproj", "{1AE78E96-A8A0-4B0F-917E-DBAF3B008D1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Auction.Persistence", "src\infrastructure\Auction.Persistence\Auction.Persistence.csproj", "{32BD91FB-468F-4380-8A28-508F5A19A56F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Auction.API", "src\presentation\Auction.API\Auction.API.csproj", "{F7DF223C-3881-409B-961F-0FF1954BEFA6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{23672DF2-6376-4A7D-90F1-656E700DBE3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23672DF2-6376-4A7D-90F1-656E700DBE3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23672DF2-6376-4A7D-90F1-656E700DBE3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23672DF2-6376-4A7D-90F1-656E700DBE3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E42C1121-8AF5-4C7A-B1E2-A26DA3ACE46D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E42C1121-8AF5-4C7A-B1E2-A26DA3ACE46D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E42C1121-8AF5-4C7A-B1E2-A26DA3ACE46D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E42C1121-8AF5-4C7A-B1E2-A26DA3ACE46D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AE78E96-A8A0-4B0F-917E-DBAF3B008D1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AE78E96-A8A0-4B0F-917E-DBAF3B008D1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AE78E96-A8A0-4B0F-917E-DBAF3B008D1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AE78E96-A8A0-4B0F-917E-DBAF3B008D1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32BD91FB-468F-4380-8A28-508F5A19A56F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32BD91FB-468F-4380-8A28-508F5A19A56F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32BD91FB-468F-4380-8A28-508F5A19A56F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32BD91FB-468F-4380-8A28-508F5A19A56F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7DF223C-3881-409B-961F-0FF1954BEFA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7DF223C-3881-409B-961F-0FF1954BEFA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7DF223C-3881-409B-961F-0FF1954BEFA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7DF223C-3881-409B-961F-0FF1954BEFA6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FED7EAAF-A26A-45F7-BE29-6CF86E21FBC3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{7A632FBF-D089-4D98-8B55-87EEDEC687AD} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{E7BE034F-4F4B-4BED-AA68-90B3C300A3CF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{23672DF2-6376-4A7D-90F1-656E700DBE3C} = {FED7EAAF-A26A-45F7-BE29-6CF86E21FBC3}
+		{E42C1121-8AF5-4C7A-B1E2-A26DA3ACE46D} = {FED7EAAF-A26A-45F7-BE29-6CF86E21FBC3}
+		{1AE78E96-A8A0-4B0F-917E-DBAF3B008D1F} = {7A632FBF-D089-4D98-8B55-87EEDEC687AD}
+		{32BD91FB-468F-4380-8A28-508F5A19A56F} = {7A632FBF-D089-4D98-8B55-87EEDEC687AD}
+		{F7DF223C-3881-409B-961F-0FF1954BEFA6} = {E7BE034F-4F4B-4BED-AA68-90B3C300A3CF}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD53F903-D08E-4C3E-8E83-6BCC7BC530E9}
+	EndGlobalSection
+EndGlobal
